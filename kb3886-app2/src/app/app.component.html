@@ -1,0 +1,4 @@
+<input
+  type="file" #fileInput
+  accept="application/vnd.ms-excel, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+  (change)="changeFile($event, fileInput.files)"/>
