@@ -1,0 +1,8 @@
+<div style="max-width: 600px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <input
+    type="file"
+    #fileInput
+    accept="application/vnd.ms-excel, application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    (change)="changeFile(fileInput.files)"
+  />
+</div>
